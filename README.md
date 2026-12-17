@@ -31,7 +31,7 @@ long. These three skills fix exactly that.
 Built by **Tarek Medhat** from real daily work running a business with an AI
 assistant. Every rule exists because its absence caused a real problem.
 
-## The three skills
+## ✨ The three skills
 
 | 📱 easy-read-answers | 🧾 change-report | 🔁 session-handoff |
 |---|---|---|
@@ -41,7 +41,7 @@ assistant. Every rule exists because its absence caused a real problem.
 
 Install all three, or pick one. They work together, and each works alone.
 
-## Before / after
+## 🔄 Before / after
 
 Same question, same facts. Without the skill:
 
@@ -76,7 +76,7 @@ things" with:
 > **Tested** — Rendered and checked at phone size.
 > **What you should do now** — Approve, or name one change.
 
-## Install
+## 🚀 Install
 
 All three, for any agent that reads `SKILL.md` (Claude Code, Codex, Cursor,
 and others):
@@ -110,14 +110,14 @@ app skills settings.
 
 </details>
 
-## Usage
+## 🛠️ Usage
 
 - **easy-read-answers** applies to every reply once installed.
 - **change-report** applies after any reply that edits, creates, or deletes.
 - **session-handoff** triggers when you ask for a handoff, a changelog,
   project instructions, or say the chat is getting long.
 
-## FAQ
+## ❓ FAQ
 
 **Do these skills run code?**
 No. Each skill is one plain-text `SKILL.md`. No scripts, no hooks, nothing to
@@ -139,21 +139,28 @@ Yes. MIT license. Edit your copy freely; improvements are welcome back via
 Because vague answers cost real time. A fixed shape makes missing information
 visible instead of hiding it in prose.
 
-## Support
+## ❤️ Support
 
 These skills are free and MIT-licensed. If they save you time, a star helps
 other people find them.
 
 
-## Contributing
+## 🤝 Contributing
 
 Improvements, real before/after examples, and fixes are welcome. See
 [CONTRIBUTING.md](CONTRIBUTING.md), the [Code of Conduct](CODE_OF_CONDUCT.md),
 and [SECURITY.md](SECURITY.md).
 
-## License
+## 📜 License
 
-MIT © Tarek Medhat. Use them, change them, share them.
+<div align="center">
+
+<img src="assets/banner.svg" alt="Clear Answers Skills" width="70%">
+
+</div>
+
+Copyright © 2026 Tarek Medhat. This project is [MIT](LICENSE) licensed.
+Use them, change them, share them.
 
 <div align="center">
 
