@@ -7,6 +7,12 @@
 **AI answers you can read in ten seconds, edits you can check in seconds,
 projects that survive a new chat.**
 
+### 🌍 Works with any AI assistant
+
+Claude, ChatGPT, Gemini, Muse, Cursor, Codex, and any other AI.
+These skills are plain-text instructions: paste them into any AI chat,
+or install them where your tool supports skills. No Claude account needed.
+
 [![License: MIT](https://img.shields.io/github/license/tarekmedhat359-gif/clear-answers-skills?color=16adb9)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/tarekmedhat359-gif/clear-answers-skills?color=2E006E)](https://github.com/tarekmedhat359-gif/clear-answers-skills/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/tarekmedhat359-gif/clear-answers-skills?color=1A6FA8)](https://github.com/tarekmedhat359-gif/clear-answers-skills/commits)
@@ -78,8 +84,18 @@ things" with:
 
 ## 🚀 Install
 
-All three, for any agent that reads `SKILL.md` (Claude Code, Codex, Cursor,
-and others):
+**Any AI chat (ChatGPT, Gemini, Muse, Claude, and others)** — no install
+needed. Open a skill file, copy its full text, and paste it into your chat
+or your AI's custom instructions:
+
+- [easy-read-answers](skills/easy-read-answers/SKILL.md)
+- [change-report](skills/change-report/SKILL.md)
+- [session-handoff](skills/session-handoff/SKILL.md)
+
+Tell the AI: "Follow these rules in every reply." That is all.
+
+**Coding agents and skill tools** — all three at once, for any agent that
+reads `SKILL.md` (Claude Code, Codex, Cursor, and others):
 
 ```bash
 npx skills add tarekmedhat359-gif/clear-answers-skills
@@ -108,6 +124,11 @@ directory, for example `~/.claude/skills/`.
 `<name>/SKILL.md`, rename it to `<name>.skill`, and upload it in the Claude
 app skills settings.
 
+**About the `.claude-plugin` folder** — that folder is only Claude's
+marketplace install format. It is one optional way to install. The skills
+themselves, in the `skills/` folder, are universal plain text and work with
+any AI assistant.
+
 </details>
 
 ## 🛠️ Usage
@@ -124,8 +145,11 @@ No. Each skill is one plain-text `SKILL.md`. No scripts, no hooks, nothing to
 audit beyond reading the file.
 
 **Which AI assistants do they work with?**
-Any agent that reads `SKILL.md` skills, including Claude Code, Codex, and
-Cursor. The Claude app accepts them as `.skill` files.
+Any of them: Claude, ChatGPT, Gemini, Muse, Cursor, Codex, and others.
+Each skill is plain-text instructions. Paste the text into any AI chat or
+custom instructions, or install it in tools that support skills. The
+`.claude-plugin` folder is only Claude's optional install format — the
+skills are not Claude-only.
 
 **Can I install only one?**
 Yes. Each skill works alone; together they cover answers, edits, and
