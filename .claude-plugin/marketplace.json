@@ -1,0 +1,1 @@
+{"name":"clear-answers-skills","owner":{"name":"Tarek Medhat"},"plugins":[{"description":"Easy-read answers, change reports, and session handoffs for AI assistants.","name":"clear-answers-skills","skills":["./skills/easy-read-answers","./skills/change-report","./skills/session-handoff"],"source":"./","strict":false}]}
